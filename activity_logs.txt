@@ -1,0 +1,36 @@
+Username: admin
+Activity: Failed Login
+IP Address: -
+----------------------------------------
+Username: admin
+Activity: Successful Login
+IP Address: -
+----------------------------------------
+Username: Password Checker
+Activity: Password Strength: STRONG
+IP Address: -
+----------------------------------------
+Username: Network
+Activity: IP Not Flagged
+IP Address: 192.63.78
+----------------------------------------
+Username: admin
+Activity: Failed Login
+IP Address: -
+----------------------------------------
+Username: admin
+Activity: Failed Login
+IP Address: -
+----------------------------------------
+Username: admin
+Activity: Successful Login
+IP Address: -
+----------------------------------------
+Username: Password Checker
+Activity: Password Strength: STRONG
+IP Address: -
+----------------------------------------
+Username: Network
+Activity: IP Not Flagged
+IP Address: 192.33.665
+----------------------------------------
